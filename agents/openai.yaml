@@ -1,0 +1,14 @@
+interface:
+  display_name: Realistic AI Filmmaking
+  short_description: Direct believable performances and consistent product ads
+  default_prompt: Use $realistic-ai-filmmaking to plan a 24-second product ad in three
+    eight-second shots.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
